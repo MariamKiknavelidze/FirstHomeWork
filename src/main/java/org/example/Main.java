@@ -53,8 +53,8 @@ public class Main {
 //                }
 //            }
 //
-//        }
-//        System.out.println("ხმოვნის რაოდენობა არის - "count);
+            }
+            System.out.println("ხმოვნის რაოდენობა არის - "count);
 
 
 //        5. შემოიტანე ნებისმიერი სტრინგი და while -ით დათვალე ამ სტრინგში
